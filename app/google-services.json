@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1007343077393",
+    "firebase_url": "https://finalexamdb-7d14c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "finalexamdb-7d14c",
+    "storage_bucket": "finalexamdb-7d14c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007343077393:android:fc765ead58ccde2d51c9b0",
+        "android_client_info": {
+          "package_name": "com.sheirenarnelia.finalexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuW-j-x0Hk2dHtzG2XnsNoDx2aJLs53Zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
